@@ -15,18 +15,31 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 ### Lists & loops
 ### variables
 
-# 🚀 Actions
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-
 # ➕ Extra
 ### Bot setup
 ### Import & export
 ### Settings
 * 
+
+# 🚀 Actions
+- Add reaction
+- Add role
+- Await message
+- Await reaction
+- Ban member
+- Bulk delete
+- Calculate
+- Check member permission
+- Check if member has role
+- Check if text ends with
+- Check if text includes
+- Check if text starts with
+- Compare
+- Create text channel
+- Create list
+- Create list object
+- Create role
+- Create variable
+- Delete list element
+- Delete message
 
