@@ -42,4 +42,34 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 - Create variable
 - Delete list element
 - Delete message
+- Delete variable
+- Evaluate
+- Find object in list
+- Get channel
+- Get channel info
+- Get guild
+- Get guild channels list
+- Get guild info
+- Get guild members list
+- Get guild roles list
+- Get interaction info
+- Get list element
+- Get member
+- Get member info
+- Get role
+- Get role info
+- get user
+- Get user info
+- Reply to interaction
+- Kick member
+- Loop through list
+- Randomise number
+- Remove role
+- Send message
+- Set member nickname
+- Set client status
+- Control variable
+- Wait
+- Start typing
+- Timeout member
 
