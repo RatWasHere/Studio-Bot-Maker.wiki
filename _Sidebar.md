@@ -6,15 +6,15 @@
 ### [Groups]()
 ### [Parameters]()
 ### [Permissions]()
-### [Slash commands]()
-### [Text commands]()
+### [Slash Commands]()
+### [Text Commands]()
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
 ### No Tutorials Yet
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
-### [Bot setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
-### [Import & export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
+### [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
+### [Import & Export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
 ### [Settings](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#settings)
 * 
 
