@@ -1,1 +1,2 @@
-![SBM screenshot](https://media.discordapp.net/attachments/988226525117698078/1136094352662339695/3DpOGoY.png?width=1136&height=701)
+# SBM screenshots
+![SBM screenshot](https://cdn.discordapp.com/attachments/988226525117698078/1136095376340951050/Yix5YDi.png)
