@@ -59,7 +59,7 @@
 - [Get Member Info]()
 - [Get Role]()
 - [Get Role Info]()
-- [Et User]()
+- [Get User]()
 - [Get User Info]()
 - [Reply To Interaction]()
 - [Kick Member]()
