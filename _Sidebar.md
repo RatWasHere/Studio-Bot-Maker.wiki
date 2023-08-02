@@ -24,7 +24,7 @@
 
 # 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
 - [Add Reaction]()
-- [Add Role](Https://Github.Com/Ratwashere/Studio-bot-maker/Wiki/Actions#Check-if-member-has-role)
+- [Add Role](Https://Github.Com/Ratwashere/Studio-bot-maker/Wiki/Actions#check-if-member-has-role)
 - [Await Message]()
 - [Await Reaction]()
 - [Ban Member]()
