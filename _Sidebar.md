@@ -40,7 +40,7 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 - [Create list object]()
 - [Create role]()
 - [Create variable]()
-- [Delete list element]
+- [Delete list element]()
 - [Delete message]()
 - [Delete variable]()
 - [Evaluate]()
