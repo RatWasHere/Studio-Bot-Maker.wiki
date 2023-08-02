@@ -1,28 +1,28 @@
 All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 # ✅ [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
-### Actions
-### Events
-### Groups
-### Parameters
-### Permissions
-### Slash commands
-### Text commands
+### [Actions]()
+### [Events]()
+### [Groups]()
+### [Parameters]()
+### [Permissions]()
+### [Slash commands]()
+### [Text commands]()
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
-### await action
-### Buttons and select menus
-### Compare action
-### Lists & loops
-### variables
+### [await action]()
+### [Buttons and select menus]()
+### [Compare action]()
+### [Lists & loops]()
+### [variables]()
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
-### Bot setup
-### Import & export
-### Settings
+### [Bot setup]()
+### [Import & export]()
+### [Settings]()
 * 
 
 # 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
-- [Add reaction]
+- [Add reaction]()
 - [Add role](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions#check-if-member-has-role)
 - [Await message]()
 - [Await reaction]()
