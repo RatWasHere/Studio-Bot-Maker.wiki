@@ -16,9 +16,9 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 ### [variables]()
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
-### [Bot setup]()
-### [Import & export]()
-### [Settings]()
+### [Bot setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
+### [Import & export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
+### [Settings](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#settings)
 * 
 
 # 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
