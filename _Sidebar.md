@@ -1,5 +1,5 @@
 All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
-# ✅ Primary
+# ✅ [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
 ### Actions
 ### Events
 ### Groups
@@ -8,20 +8,20 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 ### Slash commands
 ### Text commands
 
-# 🤝 Tutorials
+# 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
 ### await action
 ### Buttons and select menus
 ### Compare action
 ### Lists & loops
 ### variables
 
-# ➕ Extra
+# ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
 ### Bot setup
 ### Import & export
 ### Settings
 * 
 
-# 🚀 Actions
+# 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
 - Add reaction
 - Add role
 - Await message
