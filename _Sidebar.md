@@ -10,11 +10,7 @@
 ### [Text commands]()
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
-### [await action]()
-### [Buttons and select menus]()
-### [Compare action]()
-### [Lists & loops]()
-### [variables]()
+### No Tutorials Yet
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
 ### [Bot setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
