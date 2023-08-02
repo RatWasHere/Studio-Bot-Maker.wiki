@@ -15,6 +15,15 @@ All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
 ### Lists & loops
 ### variables
 
+# 🚀 Actions
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
 # ➕ Extra
 ### Bot setup
 ### Import & export
