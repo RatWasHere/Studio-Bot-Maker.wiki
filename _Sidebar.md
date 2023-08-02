@@ -1,4 +1,5 @@
-All pages are in alphabetical order (_abcdefghijklmnopqrstuvwxyz_)
+## Pages Are Sorted Alphabetically
+
 # ✅ [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
 ### [Actions]()
 ### [Events]()
