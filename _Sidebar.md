@@ -18,7 +18,6 @@
 - [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
 - [Import & Export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
 - [Settings](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#settings)
-* 
 
 # 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
 - [Add Reaction]()
