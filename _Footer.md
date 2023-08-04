@@ -5,4 +5,4 @@
 
 [Itch.io page](https://ratwashere.itch.io/studio-bot-maker)
 
-❤️ Special Thanks to Devvvyyxyz
+❤️ Special Thanks to Devvyyxyz
