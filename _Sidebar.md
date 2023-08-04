@@ -1,23 +1,23 @@
 ## Pages Are Sorted Alphabetically
 
 # 🍵 [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
-### [Studio-Bot-Maker basic how-to Guide](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#studio-bot-maker-basic-how-to-guide)
-### [In-App Screenshots](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#in-app-screenshots)
-### [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#actions)
-### [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#actions)
-### [Groups](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#groups)
-### [Parameters](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#parameters)
-### [Permissions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#permissions)
-### [Slash commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#slash-commands)
-### [text commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#text-commands)
+- [Studio-Bot-Maker basic how-to Guide](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#studio-bot-maker-basic-how-to-guide)
+- [In-App Screenshots](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#in-app-screenshots)
+- [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#actions)
+- [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#actions)
+- [Groups](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#groups)
+- [Parameters](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#parameters)
+- [Permissions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#permissions)
+- [Slash commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#slash-commands)
+- [text commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#text-commands)
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
-### No Tutorials Yet
+- No Tutorials Yet
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
-### [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
-### [Import & Export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
-### [Settings](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#settings)
+- [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
+- [Import & Export](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#import-&-export)
+- [Settings](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#settings)
 * 
 
 # 🚀 [Actions](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Actions)
