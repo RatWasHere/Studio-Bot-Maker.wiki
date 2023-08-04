@@ -12,7 +12,7 @@
 - [text commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#text-commands)
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
-- No Tutorials Yet
+- [Youtube tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials#youtube-tutorials)
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
 - [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
