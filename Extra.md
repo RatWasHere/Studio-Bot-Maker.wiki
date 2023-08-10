@@ -1,4 +1,5 @@
 # Bot setup
+![](https://cdn.discordapp.com/attachments/1010250417843740785/1139292509583974400/KbHxB7b.png)
 # Import & export
 To import/export a project head over to the top of the SBM project window and go to the "Project" tab. Once in the project tab you can pick to export your project or import a project(1).
 - Importing
