@@ -24,3 +24,8 @@ Required Parameters are Command Options that can't be left out blank, it'll alwa
 Buttons are a built-in Discord Feature (refer to the first attachment of this message) that allow messages have certain actions binded to them!
 ### 2. What are Select Menus? Just like Buttons, they're a built-in Discord Feature!
 They allow for selection of multiple options, and can be tightly customized to your needs! (refer to the second attachment of this message)
+
+# useful links
+Image splitter: [ruyili.ca/image-splitter/](https://ruyili.ca/image-splitter/)
+Image to emoji: [emojimage.com](https://emojimage.com/)
+Markdown editor: [dillinger.io](https://dillinger.io/)
