@@ -1,5 +1,3 @@
-# 🍵 Primary
-
 # Studio-Bot-Maker basic how-to Guide
 
 This wiki will give you documentation of how to start creating bots and dive deep into specific aspects of the program. First of all obviously you should know basics of any programming construct and basic terminology.
