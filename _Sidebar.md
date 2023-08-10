@@ -14,6 +14,7 @@
 
 # 🤝 [Tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials)
 - [Youtube tutorials](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials#youtube-tutorials)
+- [Rats YT content](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Tutorials#Rats-YT-content)
 
 # ➕ [Extra](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra)
 - [Bot Setup](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Extra#bot-setup)
