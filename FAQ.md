@@ -1,2 +1,2 @@
-# 1. If I create a new project by accident will my original one be lost
+## 1. If I create a new project by accident will my original one be lost
 if you have an exported version then no. If you also have created a new project but have not created a command then you can head over to `C:/.../AppData/studiodata.json`
