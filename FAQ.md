@@ -27,7 +27,7 @@ They allow for selection of multiple options, and can be tightly customized to y
 
 # useful links
 
-Image splitter: [ruyili.ca/image-splitter/](https://ruyili.ca/image-splitter/)
+Image splitter: [ruyili.ca/image-splitter](https://ruyili.ca/image-splitter/)
 
 Image to emoji: [emojimage.com](https://emojimage.com/)
 
