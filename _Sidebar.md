@@ -1,5 +1,6 @@
 ## Pages Are Sorted Alphabetically
 
+# ⁉️ [FAQ](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/FAQ)
 # 🍵 [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
 - [Studio-Bot-Maker basic how-to Guide](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#studio-bot-maker-basic-how-to-guide)
 - [In-App Screenshots](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#in-app-screenshots)
