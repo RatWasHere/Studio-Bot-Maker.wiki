@@ -7,4 +7,15 @@ If you have an exported version then no. If you also have created a new project 
 Use `</your-command-name>` inside an embed, message, or bio.
 ### 2. How do I remove the "Application did not respond"
 Use the "Reply To Interaction" action.
+### 3. What are Parameter Types?
+Parameter types are Discord's built-in "error-checker" for parameters. Bots can make use of these to skip checking if a provided argument is valid. Here's an in-detail list of what parameter types are:
+- Text: A piece of text
+- Number: an integer
+- Boolean: either true or false. Returns are true or false based on the selection
+- Role: A guild role
+- Channel: A guild channel
+- User: Returns an user, not a member
+In the case of "Role", "Channel" and "User", instead of values they'll return variables.
+### 4. What are Required Parameters, when are they used?
+Required Parameters are Command Options that can't be left out blank, it'll always require you fill them out. Required parameters can come in handy on a kick / ban / timeout command, or a suggestion command. They remove the need to check if the user actually gave your command the correct arguments, in the correct order.
 # Buttons, Select Menus.
