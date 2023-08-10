@@ -1,4 +1,3 @@
-# 🚀 Actions
 ### Add reaction
 ### Add role
 ### Await message
