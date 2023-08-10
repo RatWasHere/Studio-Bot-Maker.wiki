@@ -17,4 +17,6 @@ The last parts of the export project window is "Export" button(3), status bar(4)
 ![Export project menu](https://cdn.discordapp.com/attachments/1115087811855515699/1139243611502936135/6j1EDx7.png)
 # Settings
 ![](https://cdn.discordapp.com/attachments/1010250417843740785/1139292054283882496/wqv3m3m.png)
+
+Color(1) picks the look of the app, this look is saved to your project not the app as a whole
 ![](https://cdn.discordapp.com/attachments/1010250417843740785/1139292054032240741/08EkUAD.png)
