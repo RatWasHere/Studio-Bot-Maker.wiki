@@ -26,6 +26,7 @@ Buttons are a built-in Discord Feature (refer to the first attachment of this me
 They allow for selection of multiple options, and can be tightly customized to your needs! (refer to the second attachment of this message)
 
 # useful links
+
 Image splitter: [ruyili.ca/image-splitter/](https://ruyili.ca/image-splitter/)
 
 Image to emoji: [emojimage.com](https://emojimage.com/)
