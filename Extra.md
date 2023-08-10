@@ -1,6 +1,6 @@
-### ➕ Extra
-### Bot setup
-### Import & export
+# ➕ Extra
+## Bot setup
+## Import & export
 To import/export a project head over to the top of the SBM project window and go to the "Project" tab. Once in the project tab you can pick to export your project or import a project(1).
 - Importing
 - Exporting
