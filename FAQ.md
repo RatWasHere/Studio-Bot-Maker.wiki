@@ -18,4 +18,9 @@ Parameter types are Discord's built-in "error-checker" for parameters. Bots can 
 In the case of "Role", "Channel" and "User", instead of values they'll return variables.
 ### 4. What are Required Parameters, when are they used?
 Required Parameters are Command Options that can't be left out blank, it'll always require you fill them out. Required parameters can come in handy on a kick / ban / timeout command, or a suggestion command. They remove the need to check if the user actually gave your command the correct arguments, in the correct order.
+
 # Buttons, Select Menus.
+# 1. What are Buttons?
+Buttons are a built-in Discord Feature (refer to the first attachment of this message) that allow messages have certain actions binded to them!
+# 2. What are Select Menus? Just like Buttons, they're a built-in Discord Feature!
+They allow for selection of multiple options, and can be tightly customized to your needs! (refer to the second attachment of this message)
