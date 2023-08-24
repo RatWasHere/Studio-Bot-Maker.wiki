@@ -3,7 +3,7 @@
 If you have an exported version then no. If you also have created a new project but have not created a command then you can head over to `C:/.../AppData/studiodata.json`
 ### What are Parameter Types?
 
-# Buttons, Select Menus.
+# Buttons, Select Menus, etc...
 ### 1. What are Buttons?
 Buttons are a built-in Discord Feature (refer to the first attachment of this message) that allow messages have certain actions binded to them!
 ### 2. What are Select Menus? Just like Buttons, they're a built-in Discord Feature!
