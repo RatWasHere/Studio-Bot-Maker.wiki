@@ -9,7 +9,7 @@
 
 Latest: [Studio Bot Maker - Latest](https://github.com/RatWasHere/Studio-Bot-Maker/releases/latest)
 
-All releases [Studio Bot Maker - Releases](https://github.com/RatWasHere/Studio-Bot-Maker/releases)
+All releases: [Studio Bot Maker - Releases](https://github.com/RatWasHere/Studio-Bot-Maker/releases)
 
 # More
 
