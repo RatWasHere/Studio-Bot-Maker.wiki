@@ -1,6 +1,12 @@
 ## Pages Are Sorted Alphabetically
 
 # ⁉️ [FAQ](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/FAQ)
+- [Buttons, Select Menus, etc...]
+- [Bot intents]
+- [Error messages]
+- [Slash commands]
+- [useful links]
+
 # 🍵 [Primary](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary)
 - [Studio-Bot-Maker basic how-to Guide](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#studio-bot-maker-basic-how-to-guide)
 - [In-App Screenshots](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#in-app-screenshots)
