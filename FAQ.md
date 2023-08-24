@@ -40,7 +40,7 @@ Required Parameters are Command Options that can't be left out blank, it'll alwa
 > All support for self deployed projects is voided as we cannot predict changes as forks are not official supported by me or the official SBM team, so you will need to be able to debug issues yourself
 ### On Windows
 
-<details open>
+<details>
 <summary>🛠️ Step-by-step guide</summary>
   <br>
   
