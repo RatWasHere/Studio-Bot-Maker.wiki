@@ -14,4 +14,4 @@
 
 [Slash commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#slash-commands)
 
-[text commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#text-commands)
+[Text commands](https://github.com/RatWasHere/Studio-Bot-Maker/wiki/Primary#text-commands)
