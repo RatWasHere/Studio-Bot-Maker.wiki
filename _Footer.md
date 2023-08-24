@@ -20,6 +20,13 @@ All releases: [Studio Bot Maker - Releases](https://github.com/RatWasHere/Studio
 
 # More
 
+![GitHub forks](https://img.shields.io/github/forks/RatWasHere/Studio-bot-maker)
+![GitHub watchers](https://img.shields.io/github/watchers/RatWasHere/Studio-bot-maker)
+![GitHub issues](https://img.shields.io/github/issues-raw/RatWasHere/Studio-bot-maker)
+![GitHub Repo stars](https://img.shields.io/github/stars/RatWasHere/Studio-bot-maker)
+![GitHub repo size](https://img.shields.io/github/repo-size/RatWasHere/Studio-bot-maker)
+
+
 Actions: [AppData/Actions](https://github.com/RatWasHere/Studio-Bot-Maker/tree/main/AppData/Actions)
 
 Pull Request: [Studio Bot Maker > Pull Requests](https://github.com/RatWasHere/Studio-Bot-Maker/pulls)
