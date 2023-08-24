@@ -12,6 +12,11 @@ They allow for selection of multiple options, and can be tightly customized to y
 # Bot intents
 
 # Error messages
+### 1. Intents missing
+### 2. Bot token missing
+### 3. Missing value in action
+### 4. Incorrect action usage
+### 5. General broken action error
 
 # Slash commands
 ### 1. How do I mention Slash Commands?
