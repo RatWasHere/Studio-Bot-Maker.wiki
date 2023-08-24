@@ -35,6 +35,59 @@ In the case of "Role", "Channel" and "User", instead of values they'll return va
 ### 4. What are Required Parameters, when are they used?
 Required Parameters are Command Options that can't be left out blank, it'll always require you fill them out. Required parameters can come in handy on a kick / ban / timeout command, or a suggestion command. They remove the need to check if the user actually gave your command the correct arguments, in the correct order.
 
+# Deploying on your own
+> [!NOTE]
+> All support for self deployed projects is voided as we cannot predict changes as forks are not official supported by me or the official SBM team, so you will need to be able to debug issues yourself
+### On Windows
+
+<details open>
+<summary>🛠️ Step-by-step guide</summary>
+  <br>
+  
+  1. Enters the "studio-bot-maker-plus" folder (the one you downloaded)
+  ```
+  cd studio-bot-maker-plus
+  ```
+  
+  2. Makes a "changes" folder
+  ```
+  mkdir changes
+  ```
+
+  3. Enter changes folder
+  ```
+  cd changes
+  ```
+
+  4. Initialise a Local repo
+  ```
+  git init
+  ```
+
+  5. Pull the nessacry files from the repo
+  ```
+  git pull https://github.com/devvyyxyz/Studio-bot-maker-plus.git
+  ```
+
+  6. Download all nesscary packages
+  ```
+  npm i
+  ```
+
+  6. Start the application
+  ```
+  npm start
+  ```
+</details>
+
+### On other platforms
+> [!WARNING]
+> This way is not officially supported and was added to cater to some particular use cases where Windows could not be used. The support for this method, therefore, is limited.
+
+<details open>
+<summary>🛠️ Step-by-step guide</summary>
+</details>
+
 # useful links
 
 Image splitter: [ruyili.ca/image-splitter](https://ruyili.ca/image-splitter/)
