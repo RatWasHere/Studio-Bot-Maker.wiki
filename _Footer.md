@@ -1,5 +1,12 @@
 # Studio Bot Maker Tutorials & Wiki
-[Join Our Support Guild](https://discord.gg/2Ss44CZdvv)
+<a href="https://github.com/RatWasHere/Studio-Bot-Maker" rel="noopener nofollow ugc">
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2F%40intergrav%2Fdevins-badges%403%2Fassets%2Fcompact%2Favailable%2Fgithub_vector.svg&amp;n=-1" alt="github">
+</a>
+
+<a href="https://discord.gg/2Ss44CZdvv" rel="noopener nofollow ugc">
+<img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2F%40intergrav%2Fdevins-badges%403%2Fassets%2Fcompact%2Fsocial%2Fdiscord-plural_vector.svg&amp;n=-1" alt="discord-plural">
+</a>
+
 
 [Report A Bug](https://github.com/RatWasHere/Studio-Bot-Maker/issues/new?assignees=RatWasHere&labels=&projects=&template=bug-report.md&title=Bug%21)
 
